@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Accueil — MaCotisation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root">
+<div class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+      <div><div class="brand-text">MaCotisation</div><div class="brand-sub">Saly Faye</div></div>
+    </div>
+    <div class="topbar-right">
+      <span class="role-chip">Apprenant</span>
+      <a class="logout-btn" href="index.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+    </div>
+  </div>
+<div id="page">
+<h1 class="page-title">Bonjour, Saly 👋</h1>
+  <p class="page-sub">Voici l'état de vos cotisations</p>
+  <div class="card">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+      <div style="font-weight:700; font-size:14px;">Cotisation hebdomadaire</div>
+      <span class="badge green">À jour</span>
+    </div>
+    <div class="progress-track"><div class="progress-fill" style="width:100%;"></div></div>
+    <div style="display:flex; justify-content:space-between; font-size:11.5px; color:var(--gray-500); margin-top:7px;">
+      <span>8 / 8 semaines payées</span><span>100%</span>
+    </div>
+  </div>
+  <div class="stat-grid" style="margin-top:12px;">
+    <div class="stat-card"><div class="icn blue"><i class="fa-solid fa-sack-dollar"></i></div>
+      <div class="val">8 000 FCFA</div><div class="lbl">Total versé (hebdo)</div></div>
+    <div class="stat-card"><div class="icn red"><i class="fa-solid fa-hourglass-half"></i></div>
+      <div class="val">0</div><div class="lbl">Semaines en retard</div></div>
+  </div>
+  <div class="section-title">Mes cotisations ponctuelles</div>
+  <div class="card" style="padding:6px 16px;">
+    <div class="empty"><i class="fa-solid fa-bullhorn"></i><p>Aucune campagne active</p></div>
+  </div>
+</div>
+<div class="bottomnav">
+    <a href="apprenant-dashboard.html" class="active"><i class="fa-solid fa-house"></i>Accueil</a>
+    <a href="apprenant-historique.html" class=""><i class="fa-solid fa-clock-rotate-left"></i>Historique</a>
+    <a href="apprenant-notifications.html" class=""><i class="fa-solid fa-bell"></i>Alertes</a>
+    <a href="apprenant-profil.html" class=""><i class="fa-solid fa-user"></i>Profil</a>
+    </div>
+</div>
+</body>
+</html>

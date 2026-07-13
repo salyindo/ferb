@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Suivi — MaCotisation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root">
+<div class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+      <div><div class="brand-text">MaCotisation</div><div class="brand-sub">M. Diallo (Gérant)</div></div>
+    </div>
+    <div class="topbar-right">
+      <span class="role-chip">Gérant</span>
+      <a class="logout-btn" href="index.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+    </div>
+  </div>
+<div id="page">
+<h1 class="page-title">Suivi des paiements</h1>
+  <p class="page-sub">Tableau croisé apprenants × semaines</p>
+  <div class="matrix-wrap">
+    <table class="matrix">
+      <thead><tr><th>Apprenant</th><th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>S5</th><th>S6</th><th>S7</th><th>S8</th><th>S9</th><th>S10</th><th>S11</th><th>S12</th></tr></thead>
+      <tbody><tr><td>Saly F.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Mamy C.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Marc D.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot orange"></div></td><td><div class="dot orange"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Ndiasse M.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Seynabou M.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot orange"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Papa D.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Awa N.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr><tr><td>Ibrahima S.</td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot green"></div></td><td><div class="dot orange"></div></td><td><div class="dot orange"></div></td><td><div class="dot orange"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td><td><div class="dot red"></div></td></tr></tbody>
+    </table>
+  </div>
+  <div class="legend">
+    <span><div class="dot green" style="margin:0;"></div> Payé</span>
+    <span><div class="dot red" style="margin:0;"></div> Impayé</span>
+    <span><div class="dot orange" style="margin:0;"></div> Retard</span>
+  </div>
+  <div class="section-title">Relances</div>
+  <div class="card" style="padding:6px 16px;">
+    <div class="row-item">
+        <div class="avatar" style="background:var(--red-light); color:var(--red);">MD</div>
+        <div class="info"><div class="name">Marc Dip</div><div class="sub">3 semaine(s) de retard</div></div>
+        <a class="btn btn-outline btn-sm" href="#"><i class="fa-solid fa-paper-plane"></i> Relancer</a>
+      </div><div class="row-item">
+        <div class="avatar" style="background:var(--red-light); color:var(--red);">SM</div>
+        <div class="info"><div class="name">Seynabou Mbaye</div><div class="sub">2 semaine(s) de retard</div></div>
+        <a class="btn btn-outline btn-sm" href="#"><i class="fa-solid fa-paper-plane"></i> Relancer</a>
+      </div><div class="row-item">
+        <div class="avatar" style="background:var(--red-light); color:var(--red);">IS</div>
+        <div class="info"><div class="name">Ibrahima Sarr</div><div class="sub">4 semaine(s) de retard</div></div>
+        <a class="btn btn-outline btn-sm" href="#"><i class="fa-solid fa-paper-plane"></i> Relancer</a>
+      </div>
+  </div>
+</div>
+<div class="bottomnav">
+    <a href="gerant-dashboard.html" class=""><i class="fa-solid fa-house"></i>Accueil</a>
+    <a href="gerant-apprenants.html" class=""><i class="fa-solid fa-users"></i>Apprenants</a>
+    <a href="gerant-cotisations.html" class=""><i class="fa-solid fa-bullhorn"></i>Cotisations</a>
+    <a href="gerant-suivi.html" class="active"><i class="fa-solid fa-table-cells"></i>Suivi</a>
+    <a href="gerant-stats.html" class=""><i class="fa-solid fa-chart-pie"></i>Stats</a>
+    </div>
+</div>
+</body>
+</html>

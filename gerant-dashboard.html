@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Tableau de bord — MaCotisation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="root">
+<div class="topbar">
+    <div class="brand">
+      <div class="brand-mark"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+      <div><div class="brand-text">MaCotisation</div><div class="brand-sub">M. Diallo (Gérant)</div></div>
+    </div>
+    <div class="topbar-right">
+      <span class="role-chip">Gérant</span>
+      <a class="logout-btn" href="index.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+    </div>
+  </div>
+<div id="page">
+<h1 class="page-title">Tableau de bord</h1>
+  <p class="page-sub">Semaine 8 sur 12 · Vue d'ensemble de la classe</p>
+  <div class="stat-grid">
+    <div class="stat-card"><div class="icn blue"><i class="fa-solid fa-sack-dollar"></i></div>
+      <div class="val">56 000 FCFA</div><div class="lbl">Trésorerie totale</div></div>
+    <div class="stat-card"><div class="icn green"><i class="fa-solid fa-users"></i></div>
+      <div class="val">8</div><div class="lbl">Apprenants inscrits</div></div>
+    <div class="stat-card"><div class="icn red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <div class="val">3</div><div class="lbl">En retard</div></div>
+    <div class="stat-card"><div class="icn orange"><i class="fa-solid fa-gauge-high"></i></div>
+      <div class="val">84%</div><div class="lbl">Taux de recouvrement</div></div>
+  </div>
+  <div class="section-title">Évolution des recettes<a class="link" href="gerant-stats.html">Voir tout</a></div>
+  <div class="card"><div class="css-bars ">
+      <div class="bar-col"><div class="bar" style="height:15%;"></div><div class="bar-label">S1</div></div>
+      <div class="bar-col"><div class="bar" style="height:30%;"></div><div class="bar-label">S2</div></div>
+      <div class="bar-col"><div class="bar" style="height:44%;"></div><div class="bar-label">S3</div></div>
+      <div class="bar-col"><div class="bar" style="height:59%;"></div><div class="bar-label">S4</div></div>
+      <div class="bar-col"><div class="bar" style="height:72%;"></div><div class="bar-label">S5</div></div>
+      <div class="bar-col"><div class="bar" style="height:83%;"></div><div class="bar-label">S6</div></div>
+      <div class="bar-col"><div class="bar" style="height:93%;"></div><div class="bar-label">S7</div></div>
+      <div class="bar-col"><div class="bar" style="height:100%;"></div><div class="bar-label">S8</div></div>
+      </div></div>
+  <div class="section-title">Semaine 8 — Apprenants<a class="link" href="gerant-suivi.html">Voir le suivi</a></div>
+  <div class="card">
+    <div class="row-item">
+    <div class="avatar">SF</div>
+    <div class="info"><div class="name">Saly Faye</div><div class="sub">775679809</div></div>
+    <span class="badge green">À jour</span>
+  </div><div class="row-item">
+    <div class="avatar">MC</div>
+    <div class="info"><div class="name">Mamy Cisse</div><div class="sub">776541209</div></div>
+    <span class="badge green">À jour</span>
+  </div><div class="row-item">
+    <div class="avatar">MD</div>
+    <div class="info"><div class="name">Marc Dip</div><div class="sub">773456781</div></div>
+    <span class="badge orange">Retard</span>
+  </div><div class="row-item">
+    <div class="avatar">NM</div>
+    <div class="info"><div class="name">Ndiasse Mbow</div><div class="sub">774567890</div></div>
+    <span class="badge green">À jour</span>
+  </div>
+  </div>
+  <div class="section-title">Actions rapides</div>
+  <div class="btn-row">
+    <a class="btn btn-primary" href="gerant-paiement.html" style="flex:1"><i class="fa-solid fa-plus"></i> Paiement</a>
+    <a class="btn btn-outline" href="gerant-cotisations.html" style="flex:1"><i class="fa-solid fa-bullhorn"></i> Campagne</a>
+  </div>
+</div>
+<div class="bottomnav">
+    <a href="gerant-dashboard.html" class="active"><i class="fa-solid fa-house"></i>Accueil</a>
+    <a href="gerant-apprenants.html" class=""><i class="fa-solid fa-users"></i>Apprenants</a>
+    <a href="gerant-cotisations.html" class=""><i class="fa-solid fa-bullhorn"></i>Cotisations</a>
+    <a href="gerant-suivi.html" class=""><i class="fa-solid fa-table-cells"></i>Suivi</a>
+    <a href="gerant-stats.html" class=""><i class="fa-solid fa-chart-pie"></i>Stats</a>
+    </div>
+</div>
+</body>
+</html>
